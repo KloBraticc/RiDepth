@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "device": "a GitHub Actions Windows runner CPU",
     "runtime": "1.32.0",
     "precision": "full precision",
@@ -11,24 +11,24 @@
       "name": "Depth Anything V2 Small",
       "megabytes": 94.5,
       "milliseconds": {
-        "266": 81.589,
-        "518": 337.646
+        "266": 94.621,
+        "518": 422.578
       }
     },
     {
       "name": "RiDepth",
       "megabytes": 13.9,
       "milliseconds": {
-        "266": 25.293,
-        "518": 96.34
+        "266": 30.476,
+        "518": 123.682
       }
     },
     {
       "name": "RiDepth Tiny",
       "megabytes": 3.7,
       "milliseconds": {
-        "266": 4.121,
-        "518": 13.926
+        "266": 4.71,
+        "518": 15.339
       }
     }
   ]
